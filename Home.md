@@ -21,7 +21,7 @@ Steps
 Clone the repository:
 
 sh Copy code
-`git clone https://github.com/yourusername/ig11PassGenerator.git`
+`git clone https://github.com/edvaniofc/ig11PassGenerator.git`
 cd ig11PassGenerator
 Install dependencies:
 
